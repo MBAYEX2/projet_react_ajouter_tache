@@ -1,0 +1,4 @@
+https://glittery-elf-d74af1.netlify.app/
+
+
+npm run build     ====>>pour avoir le fichier à deployer
